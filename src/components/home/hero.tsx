@@ -15,8 +15,8 @@ export function Hero() {
           </h1>
           <div className="space-y-2 text-xl md:text-3xl font-medium leading-snug text-center">
             <p>NON Emergency Ambulatory Services</p>
-            <p>Disabled Senior Adults & Children.</p>
-            <p>Special Needs Adults & Children.</p>
+            <p>Disabled Senior Adults.</p>
+            <p>Special Needs Adults.</p>
           </div>
 
           <div className="pt-4">
