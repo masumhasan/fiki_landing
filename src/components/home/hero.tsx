@@ -14,7 +14,7 @@ export function Hero() {
             Welcome
           </h1>
           <div className="space-y-2 text-xl md:text-3xl font-medium leading-snug text-center">
-            <p>Non Emergency Medical Transportation </p>
+            <p>Non Emergency Medical Transportation</p>
 
           </div>
 
